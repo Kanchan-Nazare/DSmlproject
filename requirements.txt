@@ -1,5 +1,5 @@
+sys
 pandas
 numpy
+matplotlib
 seaborn
-sys
--e . # this will automatically trigger setup.py
