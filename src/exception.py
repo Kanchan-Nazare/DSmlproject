@@ -1,5 +1,5 @@
 import sys
-import logging
+from src.logger import logging
 def error_message_detail(error,error_detail:sys):
     _,_,exc_td=error_detail.exc_info()
     file_name=exc_td.tb_frame.f_code.co_filename
